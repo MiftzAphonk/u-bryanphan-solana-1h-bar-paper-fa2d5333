@@ -30,6 +30,7 @@ const REBALANCE_EVERY = 8;
 const TOLERANCE = 0.06;
 const TAKE_PROFIT = 0.09;
 const MAX_WEIGHT = 0.245;
+// Slippage cap sent with every order; the harness fee is 10 bps + 5 bps slippage.
 const MAX_SLIPPAGE_BPS = 500;
 const MIN_BUY_USDC = 50n * 1_000_000n;
 
